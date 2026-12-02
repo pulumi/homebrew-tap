@@ -5,13 +5,13 @@
 class Pulumi < Formula
   desc "Pulumi - Modern Infrastructure as Code. Any cloud, any language "
   homepage "https://pulumi.com"
-  version "3.278.0"
+  version "3.279.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/pulumi/pulumi/releases/download/v3.278.0/pulumi-v3.278.0-darwin-x64.tar.gz"
-      sha256 "2130033223f138d79a4d3ea6d7d9c33b2500e77b59b2e153f2aaa49b0908f446"
+      url "https://github.com/pulumi/pulumi/releases/download/v3.279.0/pulumi-v3.279.0-darwin-x64.tar.gz"
+      sha256 "f01f3be35b0fce11b2778121d7dc4080d68c5d2339d75d28c217b372b45fe27b"
 
       def install
         bin.install Dir["*"]
@@ -23,8 +23,8 @@ class Pulumi < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/pulumi/pulumi/releases/download/v3.278.0/pulumi-v3.278.0-darwin-arm64.tar.gz"
-      sha256 "cf1c6c0089364a6516ca8a49dc0c3f6b4337f0e634309a2864396e3c6036c591"
+      url "https://github.com/pulumi/pulumi/releases/download/v3.279.0/pulumi-v3.279.0-darwin-arm64.tar.gz"
+      sha256 "7d2f8818e50a16c746a661fd15687f883e3aa45a4121c2af972c37d2d9de3998"
 
       def install
         bin.install Dir["*"]
@@ -39,8 +39,8 @@ class Pulumi < Formula
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pulumi/pulumi/releases/download/v3.278.0/pulumi-v3.278.0-linux-arm64.tar.gz"
-      sha256 "35de8596e629caf1556ac7560cdbd5b09a07a096dda0e0dd035d09bb5a3287cb"
+      url "https://github.com/pulumi/pulumi/releases/download/v3.279.0/pulumi-v3.279.0-linux-arm64.tar.gz"
+      sha256 "b7072aee58e0310bcd71cd848f8d2340258199d07b4e65657aa2d22ab598fbd9"
 
       def install
         bin.install Dir["*"]
@@ -52,8 +52,8 @@ class Pulumi < Formula
       end
     end
     if Hardware::CPU.intel?
-      url "https://github.com/pulumi/pulumi/releases/download/v3.278.0/pulumi-v3.278.0-linux-x64.tar.gz"
-      sha256 "bc1b25c6ae82793ba1f0b890b2a6c0d380652694e42e8a2556736071eda9f583"
+      url "https://github.com/pulumi/pulumi/releases/download/v3.279.0/pulumi-v3.279.0-linux-x64.tar.gz"
+      sha256 "4aefe85aec249a7bfe6b6e49b89563cad2405b67eae91e2e45c6b1ce735d54b0"
 
       def install
         bin.install Dir["*"]
